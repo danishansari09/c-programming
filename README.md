@@ -8,13 +8,11 @@ A personal learning repository for C programming, covering fundamental concepts,
 - Build a strong foundation in C programming.
 - Understand memory management and pointers.
 - Develop problem-solving and programming skills.
-- Prepare for IGNOU MSc AI & ML practicals.
 - Implement data structures and algorithms in C.
 
 ## Learning Resources
 
 - Programming in ANSI C by E. Balagurusamy
-- IGNOU Data Structures study material
 - Additional programming exercises and references
 
 ## Learning Roadmap
