@@ -63,11 +63,20 @@ void ex_2_6(void)
 void ex_2_7(void)
 {
     // Include #include <math.h> at the beginning
+    #define PI 3.14126
+    #define MAX 180
+
     int angle;
-    double x;
-    angle = 45;
-    x = tan(angle);
-    printf("Angle: %.3f\n", x);
+    double x, y;
+    angle = 0;
+    printf("Angle Cos(angle)\n\n");
+    while(angle <= MAX)
+    {
+        x = (PI/MAX) * angle;
+        y = cos(x);
+        printf("%d %14.4f\n", angle, y);
+        angle = angle + 10;
+    }
 }
 
 /*----Entry Point-----*/
