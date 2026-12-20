@@ -1,5 +1,6 @@
 #include <stdio.h>
 #include <math.h>
+
 // 2.3 Printing a message
 void ex_2_3(void)
 {
